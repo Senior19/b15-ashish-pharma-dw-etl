@@ -1,0 +1,11 @@
+2026-12-21 16:01:17 - INFO - etl_dim_hcp.py started at 21/12/2026 16:01:17
+2026-12-21 16:01:17 - INFO - D-1 counts PASS actual={'total': 13, 'active': Decimal('10'), 'expired': Decimal('2'), 'unknown': Decimal('1')}
+2026-12-21 16:01:17 - INFO - D-2 changed HCPs PASS actual={'n': 2}
+2026-12-21 16:01:17 - INFO - D-3 active key duplicates PASS actual={'n': 0}
+2026-12-21 16:01:17 - INFO - D-4/D-5 cleansing and mandatory fields PASS actual={'n': 0}
+2026-12-21 16:01:17 - INFO - F-2 referential integrity PASS actual={'n': 0}
+2026-12-21 16:01:17 - INFO - F-2 temporal/orphan mapping PASS: {'RX-1001': 1, 'RX-1009': 9, 'RX-1011': -1}
+2026-12-21 16:01:17 - INFO - F-1 stratification PASS: [{'band': '1K-3K', 'n': 7, 'sales': Decimal('13576.25')}, {'band': '>3K', 'n': 3, 'sales': Decimal('14003.75')}, {'band': '<1K', 'n': 1, 'sales': Decimal('850.00')}]
+2026-12-21 16:01:17 - INFO - Validation summary 7/7 passed
+2026-12-21 16:01:17 - INFO - Status: SUCCESS
+2026-12-21 16:01:17 - INFO - etl_dim_hcp.py completed at 21/12/2026 16:01:17

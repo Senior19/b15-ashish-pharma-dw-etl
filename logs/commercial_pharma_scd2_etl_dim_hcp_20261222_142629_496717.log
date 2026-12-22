@@ -1,0 +1,4 @@
+2026-12-22 14:26:29 - INFO - etl_dim_hcp.py started at 22/12/2026 14:26:29
+2026-12-22 14:26:29 - INFO - Facts loaded: 11; HCP orphans mapped to -1: 1
+2026-12-22 14:26:29 - INFO - Status: SUCCESS
+2026-12-22 14:26:29 - INFO - etl_dim_hcp.py completed at 22/12/2026 14:26:29

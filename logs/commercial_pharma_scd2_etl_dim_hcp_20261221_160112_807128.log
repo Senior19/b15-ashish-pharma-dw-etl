@@ -1,0 +1,4 @@
+2026-12-21 16:01:12 - INFO - etl_dim_hcp.py started at 21/12/2026 16:01:12
+2026-12-21 16:01:14 - INFO - Schema initialized and unknown HCP/watermark seeded.
+2026-12-21 16:01:14 - INFO - Status: SUCCESS
+2026-12-21 16:01:14 - INFO - etl_dim_hcp.py completed at 21/12/2026 16:01:14

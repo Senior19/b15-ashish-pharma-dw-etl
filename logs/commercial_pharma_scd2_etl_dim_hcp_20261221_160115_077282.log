@@ -1,0 +1,5 @@
+2026-12-21 16:01:15 - INFO - etl_dim_hcp.py started at 21/12/2026 16:01:15
+2026-12-21 16:01:15 - INFO - Day 1 completed. Read 9 rows; loaded 8 unique HCPs.
+2026-12-21 16:01:15 - INFO - Evidence saved: C:\Users\Ashish Jha\Desktop\agli botcmp\task-5 Pharma Proj\Commercial pharma project\commercial_pharma_project\evidence\control_before_day2.csv (1 rows)
+2026-12-21 16:01:15 - INFO - Status: SUCCESS
+2026-12-21 16:01:15 - INFO - etl_dim_hcp.py completed at 21/12/2026 16:01:15

@@ -1,0 +1,11 @@
+2026-12-21 10:22:16 - INFO - etl_dim_hcp.py started at 21/12/2026 10:22:16
+2026-12-21 10:22:17 - INFO - package: mysql.connector.plugins
+2026-12-21 10:22:17 - INFO - plugin_name: caching_sha2_password
+2026-12-21 10:22:17 - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2026-12-21 10:22:17 - INFO - package: mysql.connector.plugins
+2026-12-21 10:22:17 - INFO - plugin_name: mysql_native_password
+2026-12-21 10:22:17 - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLNativePasswordAuthPlugin
+2026-12-21 10:22:17 - INFO - Day 1 completed. Read 9 rows; loaded 8 unique HCPs.
+2026-12-21 10:22:17 - INFO - Evidence saved: C:\Users\jaija.JAILAYA\Desktop\Commercial pharma project\commercial_pharma_project\evidence\control_before_day2.csv (1 rows)
+2026-12-21 10:22:17 - INFO - Status: SUCCESS
+2026-12-21 10:22:17 - INFO - etl_dim_hcp.py completed at 21/12/2026 10:22:17

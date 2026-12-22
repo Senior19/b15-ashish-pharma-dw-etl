@@ -1,0 +1,10 @@
+2026-12-21 09:33:24 - INFO - etl_dim_hcp.py started at 21/12/2026 09:33:24
+2026-12-21 09:33:25 - INFO - package: mysql.connector.plugins
+2026-12-21 09:33:25 - INFO - plugin_name: caching_sha2_password
+2026-12-21 09:33:25 - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2026-12-21 09:33:25 - INFO - package: mysql.connector.plugins
+2026-12-21 09:33:25 - INFO - plugin_name: mysql_native_password
+2026-12-21 09:33:25 - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLNativePasswordAuthPlugin
+2026-12-21 09:33:25 - INFO - Facts loaded: 11; HCP orphans mapped to -1: 1
+2026-12-21 09:33:25 - INFO - Status: SUCCESS
+2026-12-21 09:33:25 - INFO - etl_dim_hcp.py completed at 21/12/2026 09:33:25

@@ -1,0 +1,7 @@
+2026-12-22 14:26:30 - INFO - etl_dim_hcp.py started at 22/12/2026 14:26:30
+2026-12-22 14:26:30 - INFO - Evidence saved: C:\Users\Ashish Jha\Desktop\agli botcmp\task-5 Pharma Proj\Commercial pharma project\commercial_pharma_project\evidence\dim_hcp_full_actual.csv (13 rows)
+2026-12-22 14:26:30 - INFO - Evidence saved: C:\Users\Ashish Jha\Desktop\agli botcmp\task-5 Pharma Proj\Commercial pharma project\commercial_pharma_project\evidence\fact_sales_full_actual.csv (11 rows)
+2026-12-22 14:26:30 - INFO - Evidence saved: C:\Users\Ashish Jha\Desktop\agli botcmp\task-5 Pharma Proj\Commercial pharma project\commercial_pharma_project\evidence\hcp_scd2_actual.csv (4 rows)
+2026-12-22 14:26:30 - INFO - Evidence saved: C:\Users\Ashish Jha\Desktop\agli botcmp\task-5 Pharma Proj\Commercial pharma project\commercial_pharma_project\evidence\fact_mapping_actual.csv (3 rows)
+2026-12-22 14:26:30 - INFO - Status: SUCCESS
+2026-12-22 14:26:30 - INFO - etl_dim_hcp.py completed at 22/12/2026 14:26:30
