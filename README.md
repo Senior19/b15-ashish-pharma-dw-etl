@@ -82,6 +82,30 @@ python .\src\etl_dim_hcp.py --phase evidence
 > `control_table`, and `Dim_HCP` tables before recreating them. Use it only when
 > you intend to discard and rebuild the project data.
 
+## ETL workflow
+
+```mermaid
+---
+config:
+  theme: forest
+---
+flowchart TD
+    Config["MySQL config<br/>config.ini or environment variables"] --> Runner["Python ETL runner"]
+    Runner --> Init["Initialize schema"]
+    Init --> Day1["Load Day 1 HCPs"]
+    Day1 --> Day2["Load Day 2 HCP changes<br/>Apply SCD2"]
+    Day2 --> Product["Load products"]
+    Product --> Facts["Load sales facts"]
+    Facts --> Validate["Validate data"]
+    Validate --> Warehouse[("MySQL warehouse")]
+    Warehouse --> Evidence["Export evidence CSVs"]
+    Runner --> Logs["Timestamped logs"]
+    HcpDay1["Day 1 HCP CSV"] --> Day1
+    HcpDay2["Day 2 HCP CSV"] --> Day2
+    ProductCsv["Product CSV"] --> Product
+    RxCsv["Prescription CSV"] --> Facts
+```
+
 ### ETL phases
 
 | Phase | Action |
@@ -122,3 +146,7 @@ the loaded dimension and fact data.
 The schema uses MySQL `AUTO_INCREMENT`, `DATETIME`, `DECIMAL`, InnoDB
 transactions, and `%s` parameterized queries. The initializer adds the
 `load_db` column to existing project tables when it is missing.
+
+---
+
+Made by **Ashish Jha** — AI/ML Engineer
